@@ -123,22 +123,27 @@ DOI: `10.58532/nbennur3409C10`
 
 <div align="center">
 
-<a href="https://shraoshi-2006.github.io/pp/">
-<img src="https://img.shields.io/badge/PORTFOLIO-09090F?style=for-the-badge&logo=vercel&logoColor=A78BFA" />
-</a>
-
 <a href="https://github.com/shraoshi-2006">
-<img src="https://img.shields.io/badge/GITHUB-09090F?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/GitHub-09090F?style=for-the-badge&logo=github&logoColor=FFFFFF" />
 </a>
+&nbsp;
 
-<a href="https://www.linkedin.com/in/shraoshibasak">
-<img src="https://img.shields.io/badge/LINKEDIN-09090F?style=for-the-badge&logo=linkedin&logoColor=22D3EE" />
+<a href="https://x.com/">
+<img src="https://img.shields.io/badge/X%20%2F%20Twitter-09090F?style=for-the-badge&logo=x&logoColor=FFFFFF" />
+</a>
+&nbsp;
+
+<a href="https://t.me/">
+<img src="https://img.shields.io/badge/Telegram-09090F?style=for-the-badge&logo=telegram&logoColor=22D3EE" />
+</a>
+&nbsp;
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-09090F?style=for-the-badge&logo=gmail&logoColor=EA4335" />
 </a>
 
 <br/><br/>
 
 *"Curiosity builds. Consistency improves. Security matters."*
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090F,50:17112B,100:09090F&height=75&section=footer" width="100%" />
 
 </div>
