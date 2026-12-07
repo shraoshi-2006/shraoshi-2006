@@ -6,7 +6,7 @@
 
 <img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+secure+digital+experiences.;Exploring+the+intersection+of+AI+%26+Cybersecurity.;Turning+ideas+into+working+solutions](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Building+secure+digital+experiences.;Exploring+the+intersection+of+AI+%26+Cybersecurity.;Turning+ideas+into+working+solutions)." />
 
-<br/>
+</br>
 
 `Cyber Security Student`  ·  `Developer`  ·  `Open Source Contributor`
 
@@ -39,19 +39,19 @@ My focus is on learning, experimenting, and creating solutions that combine func
 **Languages & Frontend**
 
 <p>
-<img src="[https://skillicons.dev/icons?i=python,java,c,js,ts,html,css,react,nextjs,tailwind](https://skillicons.dev/icons?i=python,java,c,js,ts,html,css,react,nextjs,tailwind)" />
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts,html,css,react,nextjs,tailwind"/>
 </p>
 
 **Backend & Database**
 
 <p>
-<img src="[https://skillicons.dev/icons?i=nodejs,fastapi,php,postgres,sqlite,mysql](https://skillicons.dev/icons?i=nodejs,fastapi,php,postgres,sqlite,mysql)" />
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,php,postgres,sqlite,mysql"/>
 </p>
 
 **Tools & Platforms**
 
 <p>
-<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,postman,linux](https://skillicons.dev/icons?i=git,github,vscode,vercel,postman,linux)" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman,linux"/>
 </p>
 
 ---
@@ -87,7 +87,7 @@ DOI: `10.58532/nbennur3409C10`
 
 <img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shraoshi-2006&layout=compact&hide_border=true&bg_color=09090F&title_color=A78BFA&text_color=D4D4D8](https://github-readme-stats.vercel.app/api/top-langs/?username=shraoshi-2006\&layout=compact\&hide_border=true\&bg_color=09090F\&title_color=A78BFA\&text_color=D4D4D8)" />
 
-<br/>
+</br>
 
 \<img width="75%" src="[https://streak-stats.demolab.com?user=shraoshi-2006&hide_border=true&background=09090F&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=D4D4D8&dates=888888](https://streak-stats.demolab.com?user=shraoshi-2006\&hide_border=true\&background=09090F\&ring=A78BFA\&fire=22D3EE\&currStreakLabel=A78BFA\&sideLabels=D4D4D8\&dates=888888)" />
 
@@ -101,7 +101,7 @@ DOI: `10.58532/nbennur3409C10`
 
 <a href="[https://shraoshi-2006.github.io/pp/](https://shraoshi-2006.github.io/pp/)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-09090F?style=for-the-badge&logo=vercel&logoColor=A78BFA](https://img.shields.io/badge/PORTFOLIO-09090F?style=for-the-badge\&logo=vercel\&logoColor=A78BFA)" /> \</a> \<a href="[https://github.com/shraoshi-2006](https://github.com/shraoshi-2006)"> \<img src="[https://img.shields.io/badge/GITHUB-09090F?style=for-the-badge&logo=github&logoColor=FFFFFF](https://img.shields.io/badge/GITHUB-09090F?style=for-the-badge\&logo=github\&logoColor=FFFFFF)" /> \</a> \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-09090F?style=for-the-badge&logo=linkedin&logoColor=22D3EE](https://img.shields.io/badge/LINKEDIN-09090F?style=for-the-badge\&logo=linkedin\&logoColor=22D3EE)" /> \</a>
 
-<br/>\<br/>
+<br></br>
 
 *"Curiosity builds. Consistency improves. Security matters."*
 
