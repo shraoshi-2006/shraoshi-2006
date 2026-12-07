@@ -1,14 +1,38 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090F,50:17112B,100:09090F&height=180&section=header&text=SHRAOXI&fontSize=58&fontColor=EDE9FE&fontAlignY=42&desc=CYBER%20SECURITY%20%7C%20DEVELOPMENT%20%7C%20RESEARCH&descSize=12&descAlignY=65&descColor=A78BFA" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:17112B,100:09090F&height=160&section=header" width="100%" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+secure+digital+experiences.;Exploring+the+intersection+of+AI+%26+Cybersecurity.;Turning+ideas+into+working+solutions." />
+<h1 style="color:#EDE9FE;">SHRAOSHI</h1>
+
+<hr/>
+
+<p>
+  <b>Cyber Security Student</b>
+  &nbsp;·&nbsp;
+  <b>Developer</b>
+  &nbsp;·&nbsp;
+  <b>Open Source Contributor</b>
+</p>
 
 <br/>
 
-`Cyber Security Student` · `Developer` · `Open Source Contributor`
+<table>
+<tr>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=linux" width="55" />
+</td>
+<td align="center" width="400">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=400&lines=HELLO%2C+WORLD!;WELCOME+TO+MY+PROFILE;EXPLORE+MY+WORK." />
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=450&lines=~+system+online+~+welcome..." />
 
 </div>
 
