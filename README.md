@@ -1,21 +1,30 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:17112B,100:09090F&height=160&section=header" width="100%" />
-
-<br/>
-
-<h1 style="color:#EDE9FE;">SHRAOSHI</h1>
+<h1>SHRAOSHI</h1>
 
 <hr/>
-<div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=shraoshi-2006&label=Profile%20views&color=17112B&style=flat" />
-
-<br/><br/>
-
+<table width="100%">
+<tr>
+<td align="left">
 <a href="https://github.com/shraoshi-2006">
 <img src="https://img.shields.io/github/followers/shraoshi-2006?label=FOLLOW%20%40SHRAOSHI&style=for-the-badge&logo=github&logoColor=white&color=17112B&labelColor=09090F" />
 </a>
+</td>
+
+<td align="right">
+<img src="https://komarev.com/ghpvc/?username=shraoshi-2006&label=PROFILE%20VIEWS&color=17112B&style=for-the-badge" />
+</td>
+</tr>
+</table>
+
+<hr/>
+
+<p>
+<b>Cyber Security Student</b> ·
+<b>Developer</b> ·
+<b>Open Source Contributor</b>
+</p>
 
 </div>
 <p>
