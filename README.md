@@ -11,7 +11,6 @@
 <img src="https://img.shields.io/github/followers/shraoshi-2006?label=FOLLOW%20%40SHRAOSHI&style=for-the-badge&logo=github&logoColor=white&color=17112B&labelColor=09090F" />
 </a>
 </td>
-
 <td align="right">
 <img src="https://komarev.com/ghpvc/?username=shraoshi-2006&label=PROFILE%20VIEWS&color=17112B&style=for-the-badge" />
 </td>
@@ -27,13 +26,6 @@
 </p>
 
 </div>
-<p>
-  <b>Cyber Security Student</b>
-  &nbsp;·&nbsp;
-  <b>Developer</b>
-  &nbsp;·&nbsp;
-  <b>Open Source Contributor</b>
-</p>
 
 <br/>
 
@@ -44,15 +36,14 @@
 </td>
 <td align="center" width="400">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=400&lines=HELLO%2C+WORLD!;WELCOME+TO+MY+PROFILE;EXPLORE+MY+WORK." />
-
 </td>
 </tr>
 </table>
 
 <br/>
 
+<div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=450&lines=~+system+online+~+welcome..." />
-
 </div>
 
 ---
@@ -71,7 +62,7 @@ interests:
 currently_exploring: Secure Systems & Intelligent Technologies
 ```
 
-I enjoy exploring how technology works beneath the surface — from identifying security weaknesses to building practical applications.
+I enjoy exploring how technology works beneath the surface, from identifying security weaknesses to building practical applications.
 
 My focus is on learning, experimenting, and creating solutions that combine functionality with security.
 
@@ -126,13 +117,18 @@ DOI: `10.58532/nbennur3409C10`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shraoshi-2006&show_icons=true&hide_border=true&bg_color=09090F&title_color=A78BFA&icon_color=22D3EE&text_color=D4D4D8&rank_icon=github" />
+<a href="https://github.com/shraoshi-2006">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shraoshi-2006&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=4FD1C5&icon_color=38BDF8&text_color=E6EDF3&ring_color=8B5CF6" />
+</a>
+<a href="https://github.com/shraoshi-2006">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shraoshi-2006&layout=compact&langs_count=6&hide_border=true&border_radius=12&bg_color=0D1117&title_color=4FD1C5&text_color=E6EDF3" />
+</a>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shraoshi-2006&layout=compact&hide_border=true&bg_color=09090F&title_color=A78BFA&text_color=D4D4D8" />
+<br/><br/>
 
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=shraoshi-2006&hide_border=true&background=09090F&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=D4D4D8&dates=888888" />
+<a href="https://github.com/shraoshi-2006">
+<img width="100%" src="https://streak-stats.demolab.com?user=shraoshi-2006&theme=transparent&hide_border=true&border_radius=12&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=4FD1C5&sideLabels=4FD1C5&dates=8B949E&currStreakNum=A78BFA&sideNums=A78BFA" />
+</a>
 
 </div>
 
@@ -146,23 +142,20 @@ DOI: `10.58532/nbennur3409C10`
 <img src="https://img.shields.io/badge/GitHub-09090F?style=for-the-badge&logo=github&logoColor=FFFFFF" />
 </a>
 &nbsp;
-
 <a href="https://x.com/">
 <img src="https://img.shields.io/badge/X%20%2F%20Twitter-09090F?style=for-the-badge&logo=x&logoColor=FFFFFF" />
 </a>
 &nbsp;
-
 <a href="https://t.me/">
 <img src="https://img.shields.io/badge/Telegram-09090F?style=for-the-badge&logo=telegram&logoColor=22D3EE" />
 </a>
 &nbsp;
-
 <a href="mailto:YOUR_EMAIL">
 <img src="https://img.shields.io/badge/Email-09090F?style=for-the-badge&logo=gmail&logoColor=EA4335" />
 </a>
 
 <br/><br/>
 
-*"Curiosity builds. Consistency improves. Security matters."*
+*“Curiosity builds. Consistency improves. Security matters.”*
 
 </div>
