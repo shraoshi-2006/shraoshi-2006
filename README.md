@@ -118,10 +118,10 @@ DOI: `10.58532/nbennur3409C10`
 <div align="center">
 
 <a href="https://github.com/shraoshi-2006">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shraoshi-2006&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=4FD1C5&icon_color=38BDF8&text_color=E6EDF3&ring_color=8B5CF6" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shraoshi-2006&show_icons=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=4FD1C5&icon_color=38BDF8&text_color=E6EDF3&ring_color=8B5CF6&cache_seconds=86400" />
 </a>
 <a href="https://github.com/shraoshi-2006">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shraoshi-2006&layout=compact&langs_count=6&hide_border=true&border_radius=12&bg_color=0D1117&title_color=4FD1C5&text_color=E6EDF3" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shraoshi-2006&layout=compact&langs_count=6&hide_border=true&border_radius=12&bg_color=0D1117&title_color=4FD1C5&text_color=E6EDF3&cache_seconds=86400" />
 </a>
 
 <br/><br/>
