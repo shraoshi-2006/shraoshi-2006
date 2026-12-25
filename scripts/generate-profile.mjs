@@ -441,79 +441,203 @@ const streakSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="2
 `;
 
 /* ------------------------------------------------------------------ */
-/* Activity graph card (last 31 days, dark monochrome line + area)    */
+/* Activity graph card (last 31 days, emerald cyber telemetry theme)  */
 /* ------------------------------------------------------------------ */
 const recent = contributions.slice(-31);
 const gW = 1200;
-const gH = 420;
-const plotLeft = 90;
-const plotRight = 1150;
-const plotTop = 80;
-const plotBottom = 350;
+const gH = 440;
+const plotLeft = 86;
+const plotRight = 1146;
+const plotTop = 104;
+const plotBottom = 366;
 const plotW = plotRight - plotLeft;
 const plotH = plotBottom - plotTop;
 const rawMax = Math.max(...recent.map((day) => day.count), 1);
 const yMax = niceCeil(rawMax);
 const yTicks = yMax <= 16 ? 4 : 5;
 const stepX = recent.length > 1 ? plotW / (recent.length - 1) : plotW;
+const recentTotal = recent.reduce((sum, day) => sum + day.count, 0);
+const recentAvg = (recentTotal / Math.max(recent.length, 1)).toFixed(1);
 
 const points = recent.map((day, index) => ({
   x: plotLeft + index * stepX,
   y: plotBottom - (day.count / yMax) * plotH,
+  date: day.date,
   day: Number(day.date.split("-")[2]),
   count: day.count,
 }));
 
+const peakPoint = points.reduce((best, p) => (p.count > best.count ? p : best), points[0]);
+const peakLabel = `PEAK · ${peakPoint.count} (${monthDay(peakPoint.date)})`;
+const peakPillW = 148;
+const peakPillX = Math.min(Math.max(peakPoint.x - peakPillW / 2, plotLeft), plotRight - peakPillW);
+const peakPillY = Math.max(peakPoint.y - 42, plotTop - 18);
+
 const lineD = smoothPath(points, plotTop, plotBottom);
 const areaD = `${lineD} L ${points[points.length - 1].x.toFixed(2)} ${plotBottom} L ${points[0].x.toFixed(2)} ${plotBottom} Z`;
 
-const vGridLines = points
-  .map(
-    (p) =>
-      `<line x1="${p.x.toFixed(2)}" y1="${plotTop}" x2="${p.x.toFixed(2)}" y2="${plotBottom}" stroke="${C.grid}" stroke-opacity="0.55" stroke-width="1"/>`,
-  )
-  .join("");
+const greenForCount = (count) => {
+  if (count === 0) return "#1b2e24";
+  const ratio = count / rawMax;
+  if (ratio < 0.25) return "#0e4429";
+  if (ratio < 0.5) return "#26a641";
+  if (ratio < 0.8) return "#39d353";
+  return "#7ee787";
+};
 
 const hGridLines = Array.from({ length: yTicks + 1 }, (_, i) => {
   const value = (yMax / yTicks) * i;
   const y = plotBottom - (value / yMax) * plotH;
+  const isBase = i === 0;
   return `
-    <line x1="${plotLeft}" y1="${y.toFixed(2)}" x2="${plotRight}" y2="${y.toFixed(2)}" stroke="${C.grid}" stroke-opacity="0.55" stroke-width="1"/>
-    <text x="${plotLeft - 12}" y="${(y + 4).toFixed(2)}" text-anchor="end" font-family="${FONT}" font-size="13" fill="${C.muted}">${Math.round(value)}</text>`;
+    <line x1="${plotLeft}" y1="${y.toFixed(2)}" x2="${plotRight}" y2="${y.toFixed(2)}" stroke="${isBase ? "#234a34" : "#1a3326"}" stroke-width="${isBase ? "1.5" : "1"}"${isBase ? "" : ' stroke-dasharray="4 7"'}/>
+    <text x="${plotLeft - 14}" y="${(y + 4).toFixed(2)}" text-anchor="end" font-family="${FONT}" font-size="12.5" fill="#7d9687">${Math.round(value)}</text>`;
 }).join("");
+
+// Subtle vertical histogram bars behind the glowing curve (hybrid bar + spline)
+const barW = Math.max(6, Math.min(14, stepX * 0.42));
+const bars = points
+  .filter((p) => p.count > 0)
+  .map((p) => {
+    const h = Math.max(3, plotBottom - p.y);
+    const fill = greenForCount(p.count);
+    return `<rect x="${(p.x - barW / 2).toFixed(2)}" y="${p.y.toFixed(2)}" width="${barW.toFixed(2)}" height="${h.toFixed(2)}" rx="3" fill="${fill}" fill-opacity="0.16"/>`;
+  })
+  .join("");
+
+const xTicks = points
+  .map(
+    (p) =>
+      `<line x1="${p.x.toFixed(2)}" y1="${plotBottom}" x2="${p.x.toFixed(2)}" y2="${plotBottom + 5}" stroke="${p.count > 0 ? "#26a641" : "#1f3328"}" stroke-width="1.5"/>`,
+  )
+  .join("");
 
 const xLabels = points
   .map(
     (p) =>
-      `<text x="${p.x.toFixed(2)}" y="${plotBottom + 24}" text-anchor="middle" font-family="${FONT}" font-size="13" fill="${C.muted}">${p.day}</text>`,
+      `<text x="${p.x.toFixed(2)}" y="${plotBottom + 24}" text-anchor="middle" font-family="${FONT}" font-size="12.5" font-weight="${p === peakPoint ? "700" : "400"}" fill="${p === peakPoint ? "#7ee787" : p.count > 0 ? "#9bb5a5" : "#566e60"}">${p.day}</text>`,
   )
   .join("");
 
 const dots = points
-  .map(
-    (p) =>
-      `<circle cx="${p.x.toFixed(2)}" cy="${p.y.toFixed(2)}" r="4.5" fill="#ffffff" stroke="${C.bg}" stroke-width="1.5"/>`,
-  )
+  .map((p) => {
+    const fill = greenForCount(p.count);
+    if (p === peakPoint && p.count > 0) {
+      return `
+    <circle cx="${p.x.toFixed(2)}" cy="${p.y.toFixed(2)}" r="10" fill="none" stroke="#7ee787" stroke-width="1.8" opacity="0.7">
+      <animate attributeName="r" values="7;19;7" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;0;0.85" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="${p.x.toFixed(2)}" cy="${p.y.toFixed(2)}" r="6" fill="#7ee787" stroke="${C.bg}" stroke-width="2"/>`;
+    }
+    const r = p.count === 0 ? 3 : 4.5;
+    return `<circle cx="${p.x.toFixed(2)}" cy="${p.y.toFixed(2)}" r="${r}" fill="${fill}" stroke="${p.count > 0 ? C.bg : "#0d1117"}" stroke-width="1.5"/>`;
+  })
   .join("");
+
+const lastPt = points[points.length - 1];
+const MONO = "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace";
 
 const activityGraphSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="${gW}" height="${gH}" viewBox="0 0 ${gW} ${gH}" role="img" aria-label="${esc(displayName)}'s Contribution Graph">
   <defs>
+    <linearGradient id="greenLineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#26a641"/>
+      <stop offset="35%" stop-color="#39d353"/>
+      <stop offset="70%" stop-color="#4ae168"/>
+      <stop offset="100%" stop-color="#7ee787"/>
+    </linearGradient>
+    <linearGradient id="greenAreaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#39d353" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#26a641" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#006d32" stop-opacity="0.01"/>
+    </linearGradient>
+    <radialGradient id="peakAura" cx="${((peakPoint.x / gW) * 100).toFixed(1)}%" cy="${((peakPoint.y / gH) * 100).toFixed(1)}%" r="36%">
+      <stop offset="0%" stop-color="#39d353" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="neonGreenGlow" x="-10%" y="-25%" width="120%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
     <clipPath id="plotClip">
-      <rect x="${plotLeft - 2}" y="${plotTop - 6}" width="${plotW + 4}" height="${plotH + 10}"/>
+      <rect x="${plotLeft - 14}" y="${plotTop - 16}" width="${plotW + 28}" height="${plotH + 30}"/>
     </clipPath>
   </defs>
-  ${card(gW, gH)}
-  <text x="${gW / 2}" y="44" text-anchor="middle" font-family="${FONT}" font-size="20" font-weight="600" fill="${C.text}">${esc(displayName)}'s Contribution Graph</text>
-  ${vGridLines}
-  ${hGridLines}
-  <g clip-path="url(#plotClip)">
-    <path d="${areaD}" fill="#ffffff" fill-opacity="0.1"/>
-    <path d="${lineD}" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-    ${dots}
+
+  <!-- Card frame & ambient emerald aura -->
+  <rect x="0.5" y="0.5" width="${gW - 1}" height="${gH - 1}" rx="12" fill="${C.bg}" stroke="#39d353" stroke-opacity="0.38"/>
+  <rect x="1" y="1" width="${gW - 2}" height="${gH - 2}" rx="11.5" fill="url(#peakAura)"/>
+
+  <!-- Cyber corner brackets -->
+  <path d="M 14 28 L 14 14 L 28 14" fill="none" stroke="#39d353" stroke-width="2" stroke-linecap="round"/>
+  <path d="M ${gW - 28} 14 L ${gW - 14} 14 L ${gW - 14} 28" fill="none" stroke="#39d353" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 14 ${gH - 28} L 14 ${gH - 14} L 28 ${gH - 14}" fill="none" stroke="#39d353" stroke-width="2" stroke-linecap="round"/>
+  <path d="M ${gW - 28} ${gH - 14} L ${gW - 14} ${gH - 14} L ${gW - 14} ${gH - 28}" fill="none" stroke="#39d353" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Header & live telemetry pills -->
+  <circle cx="48" cy="40" r="4.5" fill="#39d353">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="64" y="46" font-family="${FONT}" font-size="20" font-weight="700" fill="${C.text}">${esc(displayName)}'s Contribution Graph</text>
+  <text x="64" y="66" font-family="${MONO}" font-size="11.5" fill="#7d9687" letter-spacing="0.6">LAST 31 DAYS · COMMIT PULSE TELEMETRY</text>
+
+  <g transform="translate(${gW - 398}, 28)">
+    <rect x="0" y="0" width="114" height="32" rx="7" fill="#0f1f16" stroke="#26a641" stroke-opacity="0.55"/>
+    <text x="57" y="21" text-anchor="middle" font-family="${MONO}" font-size="12" font-weight="600" fill="#7ee787">SUM: ${esc(fmt(recentTotal))}</text>
+
+    <rect x="124" y="0" width="118" height="32" rx="7" fill="#0f1f16" stroke="#26a641" stroke-opacity="0.55"/>
+    <text x="183" y="21" text-anchor="middle" font-family="${MONO}" font-size="12" font-weight="600" fill="#39d353">AVG: ${recentAvg}/d</text>
+
+    <rect x="252" y="0" width="106" height="32" rx="7" fill="#0f1f16" stroke="#39d353" stroke-opacity="0.7"/>
+    <text x="305" y="21" text-anchor="middle" font-family="${MONO}" font-size="12" font-weight="600" fill="#4ae168">MAX: ${peakPoint.count}</text>
   </g>
+
+  <line x1="36" y1="80" x2="${gW - 36}" y2="80" stroke="#1a3326" stroke-width="1"/>
+
+  <!-- Grid -->
+  ${hGridLines}
+  ${xTicks}
+
+  <!-- Hybrid bars + glowing area & spline -->
+  <g clip-path="url(#plotClip)">
+    ${bars}
+    <line x1="${peakPoint.x.toFixed(2)}" y1="${peakPoint.y.toFixed(2)}" x2="${peakPoint.x.toFixed(2)}" y2="${plotBottom}" stroke="#39d353" stroke-opacity="0.4" stroke-dasharray="3 5" stroke-width="1.2"/>
+    <path d="${areaD}" fill="url(#greenAreaGrad)"/>
+    <path d="${lineD}" fill="none" stroke="url(#greenLineGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonGreenGlow)"/>
+    ${dots}
+    <circle cx="${lastPt.x.toFixed(2)}" cy="${lastPt.y.toFixed(2)}" r="7" fill="none" stroke="#39d353" stroke-width="1.5" opacity="0.6">
+      <animate attributeName="r" values="5;12;5" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0;0.8" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Peak callout pill -->
+  ${
+    peakPoint.count > 0
+      ? `<g>
+    <rect x="${peakPillX.toFixed(2)}" y="${peakPillY.toFixed(2)}" width="${peakPillW}" height="24" rx="12" fill="#0d2318" stroke="#39d353" stroke-width="1.2"/>
+    <text x="${(peakPillX + peakPillW / 2).toFixed(2)}" y="${(peakPillY + 16).toFixed(2)}" text-anchor="middle" font-family="${MONO}" font-size="11.5" font-weight="700" fill="#7ee787">${esc(peakLabel)}</text>
+  </g>`
+      : ""
+  }
+
+  <!-- Axis labels & heat-map legend -->
   ${xLabels}
-  <text x="${(plotLeft + plotRight) / 2}" y="${gH - 16}" text-anchor="middle" font-family="${FONT}" font-size="14" font-weight="600" fill="${C.text}">Days</text>
-  <text x="26" y="${(plotTop + plotBottom) / 2}" text-anchor="middle" transform="rotate(-90 26 ${(plotTop + plotBottom) / 2})" font-family="${FONT}" font-size="14" font-weight="600" fill="${C.text}">Contributions</text>
+  <text x="${(plotLeft + plotRight) / 2}" y="${gH - 18}" text-anchor="middle" font-family="${FONT}" font-size="13.5" font-weight="600" fill="#9bb5a5">Days</text>
+  <text x="26" y="${(plotTop + plotBottom) / 2}" text-anchor="middle" transform="rotate(-90 26 ${(plotTop + plotBottom) / 2})" font-family="${FONT}" font-size="13.5" font-weight="600" fill="#9bb5a5">Contributions</text>
+
+  <g transform="translate(${gW - 188}, ${gH - 29})">
+    <text x="0" y="10" font-family="${MONO}" font-size="10.5" fill="#7d9687">Less</text>
+    <rect x="34" y="1" width="11" height="11" rx="2.5" fill="#1b2e24"/>
+    <rect x="49" y="1" width="11" height="11" rx="2.5" fill="#0e4429"/>
+    <rect x="64" y="1" width="11" height="11" rx="2.5" fill="#26a641"/>
+    <rect x="79" y="1" width="11" height="11" rx="2.5" fill="#39d353"/>
+    <rect x="94" y="1" width="11" height="11" rx="2.5" fill="#7ee787"/>
+    <text x="113" y="10" font-family="${MONO}" font-size="10.5" fill="#7d9687">More</text>
+  </g>
 </svg>
 `;
 
