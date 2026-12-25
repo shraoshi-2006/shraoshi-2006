@@ -8,27 +8,27 @@
   <text x="24" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#4fd1c5">Most Used Languages</text>
   <line x1="24" y1="44" x2="456" y2="44" stroke="#1f2937"/>
   <g clip-path="url(#langBarClip)">
-    <rect x="24.00" y="54" width="227.00" height="8" fill="#8993be"/><rect x="251.00" y="54" width="127.77" height="8" fill="#facc15"/><rect x="378.77" y="54" width="20.49" height="8" fill="#a855f7"/><rect x="399.26" y="54" width="19.55" height="8" fill="#f97316"/><rect x="418.82" y="54" width="19.27" height="8" fill="#38bdf8"/><rect x="438.09" y="54" width="17.91" height="8" fill="#3b82f6"/>
+    <rect x="24.00" y="54" width="226.46" height="8" fill="#8993be"/><rect x="250.46" y="54" width="128.50" height="8" fill="#facc15"/><rect x="378.96" y="54" width="20.44" height="8" fill="#a855f7"/><rect x="399.40" y="54" width="19.51" height="8" fill="#f97316"/><rect x="418.91" y="54" width="19.22" height="8" fill="#38bdf8"/><rect x="438.13" y="54" width="17.87" height="8" fill="#3b82f6"/>
   </g>
   
   <circle cx="28" cy="88" r="4" fill="#8993be"/>
   <text x="40" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">PHP</text>
-  <text x="220" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">52.49%</text>
+  <text x="220" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">52.37%</text>
   <circle cx="28" cy="116" r="4" fill="#facc15"/>
   <text x="40" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">JavaScript</text>
-  <text x="220" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">29.55%</text>
+  <text x="220" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">29.71%</text>
   <circle cx="28" cy="144" r="4" fill="#a855f7"/>
   <text x="40" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">CSS</text>
-  <text x="220" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">4.74%</text>
+  <text x="220" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">4.73%</text>
   
   <circle cx="252" cy="88" r="4" fill="#f97316"/>
   <text x="264" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">HTML</text>
-  <text x="456" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">4.52%</text>
+  <text x="456" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">4.51%</text>
   <circle cx="252" cy="116" r="4" fill="#38bdf8"/>
   <text x="264" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">Python</text>
-  <text x="456" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">4.46%</text>
+  <text x="456" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">4.45%</text>
   <circle cx="252" cy="144" r="4" fill="#3b82f6"/>
   <text x="264" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">TypeScript</text>
-  <text x="456" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">4.14%</text>
+  <text x="456" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">4.13%</text>
   <text x="24" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b">Share of bytes across public repositories</text>
 </svg>
