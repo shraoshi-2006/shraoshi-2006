@@ -32,22 +32,121 @@ My focus is on learning, experimenting, and creating solutions that combine func
 
 <img src="./assets/section-toolbox.svg" width="100%" alt="02 / Technical Arsenal" />
 
-<div align="center">
+**Programming Languages**
 
-**Languages & Frontend**<br/>
-<img src="./assets/toolbox-languages.svg" alt="Python, Java, C, JavaScript, TypeScript, HTML, CSS, React, Next.js, and Tailwind CSS" />
+<table>
+  <tr>
+    <td align="center" width="105">
+      <img src="./assets/icons/python.svg" width="38" height="38" alt="Python" /><br/>
+      <a href="https://www.python.org/">Python</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/java.svg" width="38" height="38" alt="Java" /><br/>
+      <a href="https://www.java.com/">Java</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/c.svg" width="38" height="38" alt="C" /><br/>
+      <a href="https://en.wikipedia.org/wiki/C_(programming_language)">C</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/javascript.svg" width="38" height="38" alt="JavaScript" /><br/>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">JavaScript</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/typescript.svg" width="38" height="38" alt="TypeScript" /><br/>
+      <a href="https://www.typescriptlang.org/">TypeScript</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/php.svg" width="38" height="38" alt="PHP" /><br/>
+      <a href="https://www.php.net/">PHP</a>
+    </td>
+  </tr>
+</table>
 
-<br/><br/>
+**Frontend Development**
 
-**Backend & Database**<br/>
-<img src="./assets/toolbox-backend.svg" alt="Node.js, FastAPI, PHP, PostgreSQL, SQLite, and MySQL" />
+<table>
+  <tr>
+    <td align="center" width="105">
+      <img src="./assets/icons/react.svg" width="38" height="38" alt="React" /><br/>
+      <a href="https://react.dev/">React</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/nextjs.svg" width="38" height="38" alt="Next.js" /><br/>
+      <a href="https://nextjs.org/">Next.js</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/tailwindcss.svg" width="38" height="38" alt="Tailwind CSS" /><br/>
+      <a href="https://tailwindcss.com/">Tailwind CSS</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/html5.svg" width="38" height="38" alt="HTML5" /><br/>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">HTML5</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/css3.svg" width="38" height="38" alt="CSS3" /><br/>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">CSS3</a>
+    </td>
+  </tr>
+</table>
 
-<br/><br/>
+**Backend & Databases**
 
-**Tools & Platforms**<br/>
-<img src="./assets/toolbox-tools.svg" alt="Git, GitHub, VS Code, Vercel, Postman, and Linux" />
+<table>
+  <tr>
+    <td align="center" width="105">
+      <img src="./assets/icons/nodejs.svg" width="38" height="38" alt="Node.js" /><br/>
+      <a href="https://nodejs.org/">Node.js</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/fastapi.svg" width="38" height="38" alt="FastAPI" /><br/>
+      <a href="https://fastapi.tiangolo.com/">FastAPI</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/postgresql.svg" width="38" height="38" alt="PostgreSQL" /><br/>
+      <a href="https://www.postgresql.org/">PostgreSQL</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/sqlite.svg" width="38" height="38" alt="SQLite" /><br/>
+      <a href="https://www.sqlite.org/">SQLite</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/mysql.svg" width="38" height="38" alt="MySQL" /><br/>
+      <a href="https://www.mysql.com/">MySQL</a>
+    </td>
+  </tr>
+</table>
 
-</div>
+**Tools & Platforms**
+
+<table>
+  <tr>
+    <td align="center" width="105">
+      <img src="./assets/icons/git.svg" width="38" height="38" alt="Git" /><br/>
+      <a href="https://git-scm.com/">Git</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/github.svg" width="38" height="38" alt="GitHub" /><br/>
+      <a href="https://github.com/">GitHub</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/vscode.svg" width="38" height="38" alt="VS Code" /><br/>
+      <a href="https://code.visualstudio.com/">VS Code</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/vercel.svg" width="38" height="38" alt="Vercel" /><br/>
+      <a href="https://vercel.com/">Vercel</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/postman.svg" width="38" height="38" alt="Postman" /><br/>
+      <a href="https://www.postman.com/">Postman</a>
+    </td>
+    <td align="center" width="105">
+      <img src="./assets/icons/linux.svg" width="38" height="38" alt="Linux" /><br/>
+      <a href="https://www.kernel.org/">Linux</a>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
