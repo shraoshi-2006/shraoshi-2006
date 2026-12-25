@@ -130,6 +130,12 @@ DOI: `10.58532/nbennur3409C10`
 <img width="100%" src="https://streak-stats.demolab.com?user=shraoshi-2006&theme=transparent&hide_border=true&border_radius=12&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=4FD1C5&sideLabels=4FD1C5&dates=8B949E&currStreakNum=A78BFA&sideNums=A78BFA" />
 </a>
 
+<br/><br/>
+
+<a href="https://github.com/shraoshi-2006">
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shraoshi-2006&bg_color=0D1117&color=E6EDF3&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true&radius=12" alt="Shraoshi Basak's Contribution Graph" />
+</a>
+
 </div>
 
 ---
