@@ -1,54 +1,16 @@
+<img src="./assets/hero-name.svg" width="100%" alt="Shraoshi Basak — Cyber Security Student, Developer, Open Source Contributor" />
+
 <div align="center">
-
-<h1>SHRAOSHI</h1>
-
-<hr/>
-
-<table width="100%">
-<tr>
-<td align="left">
 <a href="https://github.com/shraoshi-2006">
-<img src="https://img.shields.io/github/followers/shraoshi-2006?label=FOLLOW%20%40SHRAOSHI&style=for-the-badge&logo=github&logoColor=white&color=17112B&labelColor=09090F" />
+<img src="https://img.shields.io/github/followers/shraoshi-2006?label=FOLLOW%20%40SHRAOSHI&style=for-the-badge&logo=github&logoColor=white&color=17112B&labelColor=09090F" alt="GitHub followers" />
 </a>
-</td>
-<td align="right">
-<img src="https://komarev.com/ghpvc/?username=shraoshi-2006&label=PROFILE%20VIEWS&color=17112B&style=for-the-badge" />
-</td>
-</tr>
-</table>
-
-<hr/>
-
-<p>
-<b>Cyber Security Student</b> ·
-<b>Developer</b> ·
-<b>Open Source Contributor</b>
-</p>
-
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=shraoshi-2006&label=PROFILE%20VIEWS&color=17112B&style=for-the-badge" alt="Profile views" />
 </div>
 
 <br/>
 
-<table>
-<tr>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=linux" width="55" />
-</td>
-<td align="center" width="400">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=400&lines=HELLO%2C+WORLD!;WELCOME+TO+MY+PROFILE;EXPLORE+MY+WORK." />
-</td>
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=450&lines=~+system+online+~+welcome..." />
-</div>
-
----
-
-### 01 / THE IDENTITY
+<img src="./assets/section-identity.svg" width="100%" alt="01 / The Identity" />
 
 ```yaml
 name: Shraoxi Basak
@@ -66,31 +28,30 @@ I enjoy exploring how technology works beneath the surface, from identifying sec
 
 My focus is on learning, experimenting, and creating solutions that combine functionality with security.
 
----
+<br/>
 
-### 02 / TECHNICAL ARSENAL
+<img src="./assets/section-toolbox.svg" width="100%" alt="02 / Technical Arsenal" />
 
-**Languages & Frontend**
+<div align="center">
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,c,js,ts,html,css,react,nextjs,tailwind" />
-</p>
+**Languages & Frontend**<br/>
+<img src="./assets/toolbox-languages.svg" alt="Python, Java, C, JavaScript, TypeScript, HTML, CSS, React, Next.js, and Tailwind CSS" />
 
-**Backend & Database**
+<br/><br/>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,php,postgres,sqlite,mysql" />
-</p>
+**Backend & Database**<br/>
+<img src="./assets/toolbox-backend.svg" alt="Node.js, FastAPI, PHP, PostgreSQL, SQLite, and MySQL" />
 
-**Tools & Platforms**
+<br/><br/>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman,linux" />
-</p>
+**Tools & Platforms**<br/>
+<img src="./assets/toolbox-tools.svg" alt="Git, GitHub, VS Code, Vercel, Postman, and Linux" />
 
----
+</div>
 
-### 03 / SELECTED WORKS
+<br/>
+
+<img src="./assets/section-works.svg" width="100%" alt="03 / Selected Works" />
 
 | Project | Overview | Focus |
 |---|---|---|
@@ -99,9 +60,9 @@ My focus is on learning, experimenting, and creating solutions that combine func
 | [Portfolio](https://github.com/shraoshi-2006/pp) | Personal Developer Portfolio | Web Development |
 | [Assembly](https://github.com/anubhab7105/Assembly) | Open-source AI research workspace | Open Source |
 
----
+<br/>
 
-### 04 / RESEARCH & PUBLICATIONS
+<img src="./assets/section-research.svg" width="100%" alt="04 / Research & Publications" />
 
 **Adversarial Machine Learning: Attacks, Defenses, and Emerging Challenges**
 
@@ -111,53 +72,56 @@ Contributing author in:
 
 DOI: `10.58532/nbennur3409C10`
 
----
+<br/>
 
-### 05 / GITHUB ACTIVITY
+<img src="./assets/section-activity.svg" width="100%" alt="05 / GitHub Activity" />
 
 <div align="center">
-
-<a href="https://github.com/shraoshi-2006">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shraoshi-2006&show_icons=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=4FD1C5&icon_color=38BDF8&text_color=E6EDF3&ring_color=8B5CF6&cache_seconds=86400" />
-</a>
-<a href="https://github.com/shraoshi-2006">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shraoshi-2006&layout=compact&langs_count=6&hide_border=true&border_radius=12&bg_color=0D1117&title_color=4FD1C5&text_color=E6EDF3&cache_seconds=86400" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/shraoshi-2006">
-<img width="100%" src="https://streak-stats.demolab.com?user=shraoshi-2006&theme=transparent&hide_border=true&border_radius=12&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=4FD1C5&sideLabels=4FD1C5&dates=8B949E&currStreakNum=A78BFA&sideNums=A78BFA" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/shraoshi-2006">
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shraoshi-2006&bg_color=0D1117&color=E6EDF3&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true&radius=12" alt="Shraoshi Basak's Contribution Graph" />
-</a>
-
+  <a href="https://github.com/shraoshi-2006">
+    <img src="./profile/stats.svg" width="48%" alt="Shraoshi Basak's GitHub stats" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/shraoshi-2006">
+    <img src="./profile/top-langs.svg" width="48%" alt="Most used languages" />
+  </a>
 </div>
 
----
+<br/>
 
-### 06 / CONNECT
+<div align="center">
+  <a href="https://github.com/shraoshi-2006">
+    <img src="./profile/streak.svg" width="100%" alt="Contribution streak" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/shraoshi-2006">
+    <img src="./profile/activity-graph.svg" width="100%" alt="Shraoshi Basak's Contribution Graph" />
+  </a>
+</div>
+
+<br/>
+
+<img src="./assets/section-connect.svg" width="100%" alt="06 / Connect" />
 
 <div align="center">
 
 <a href="https://github.com/shraoshi-2006">
-<img src="https://img.shields.io/badge/GitHub-09090F?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/GitHub-09090F?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
 </a>
 &nbsp;
 <a href="https://x.com/">
-<img src="https://img.shields.io/badge/X%20%2F%20Twitter-09090F?style=for-the-badge&logo=x&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/X%20%2F%20Twitter-09090F?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X / Twitter" />
 </a>
 &nbsp;
 <a href="https://t.me/">
-<img src="https://img.shields.io/badge/Telegram-09090F?style=for-the-badge&logo=telegram&logoColor=22D3EE" />
+<img src="https://img.shields.io/badge/Telegram-09090F?style=for-the-badge&logo=telegram&logoColor=22D3EE" alt="Telegram" />
 </a>
 &nbsp;
 <a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-09090F?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+<img src="https://img.shields.io/badge/Email-09090F?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
 </a>
 
 <br/><br/>
