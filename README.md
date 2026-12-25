@@ -1,4 +1,4 @@
-<img src="./assets/hero-banner.jpg" width="100%" alt="Shraoshi Basak — Cyber Security Student | Web Developer" />
+<img src="./assets/hero-banner.svg" width="100%" alt="Shraoshi Basak — Cyber Security Student | Web Developer" />
 
 <div align="center">
 <a href="https://github.com/shraoshi-2006">
